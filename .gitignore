@@ -1,3 +1,7 @@
 out/
 node_modules/
 !out/*.png
+.linkedin-cookies.json
+.linkedin-posted.json
+out/*.mp4
+out/*.png
