@@ -1,0 +1,70 @@
+{
+  "sign": {
+    "v2": {
+      "caption": "Contrato impresso em 2026? O Sign tem assinatura digital com certificado ICP-Brasil. Cliente assina pelo celular em 2 minutos, sem reconhecimento de firma.",
+      "hashtags": "#startupbrasil #saas #sign #guebly #assinaturadigital #icpbrasil",
+      "cta": "Comenta SIGN que eu mando o link"
+    },
+    "v3": {
+      "caption": "Enquanto eu dormia, 3 escritórios assinaram contratos pelo Sign sem reconhecimento de firma. Certificado ICP-Brasil gerado automático.",
+      "hashtags": "#startupbrasil #saas #sign #guebly #advocacia #contratos",
+      "cta": "Comenta SIGN"
+    },
+    "v4": {
+      "caption": "POV: cliente pediu pra assinar contrato. Mandei o link. 2 minutos. Certificado ICP-Brasil gerado. Sem cartório, sem Correios.",
+      "hashtags": "#startupbrasil #saas #sign #guebly #icpbrasil #advocacia",
+      "cta": "Comenta SIGN que eu mando o link"
+    }
+  },
+  "converteza": {
+    "v2": {
+      "caption": "CRM que o time realmente usa. O Converteza organiza seu funil e avisa quando retomar contato com lead parado. Sem treinamento, sem configuração.",
+      "hashtags": "#startupbrasil #saas #converteza #guebly #crm #vendas",
+      "cta": "Comenta CRM"
+    },
+    "v3": {
+      "caption": "Enquanto eu dormia, o Converteza avisou 7 leads parados para o time retomar. 2 fecharam. Timing é tudo em vendas.",
+      "hashtags": "#startupbrasil #saas #converteza #guebly #crm #vendas",
+      "cta": "Comenta CRM"
+    },
+    "v4": {
+      "caption": "POV: lead sumido há 3 semanas. O Converteza avisou: hora de retomar. Ligou. Timing certeiro. FECHOU.",
+      "hashtags": "#startupbrasil #saas #converteza #guebly #crm #funiildevendas",
+      "cta": "Comenta CRM que eu mando o link"
+    }
+  },
+  "passolab": {
+    "v2": {
+      "caption": "Sistema feito para clínica ABA. ABLLS-R e VB-MAPP integrados, prontuário digital, relatório de evolução automático. Teste grátis.",
+      "hashtags": "#startupbrasil #saas #passolab #guebly #aba #tea #autismo",
+      "cta": "Comenta PASSO"
+    },
+    "v3": {
+      "caption": "Enquanto eu dormia, 2 clínicas ABA geraram relatório de evolução automático pelo Passolab. Economia de 2h por relatório, toda semana.",
+      "hashtags": "#startupbrasil #saas #passolab #guebly #aba #clinica #tea",
+      "cta": "Comenta PASSO"
+    },
+    "v4": {
+      "caption": "POV: clínica ABA precisava de relatório pra família. Antes: 2h no Excel. Com o Passolab: gerado automático do prontuário. FECHOU.",
+      "hashtags": "#startupbrasil #saas #passolab #guebly #aba #tea #autismo",
+      "cta": "Comenta PASSO que eu mando o link"
+    }
+  },
+  "karda": {
+    "v2": {
+      "caption": "Cardápio digital com foto para restaurantes. Cliente acessa pelo celular, vê a foto, faz o pedido. Sem app, sem taxa do iFood.",
+      "hashtags": "#startupbrasil #saas #karda #guebly #cardapio #restaurante #delivery",
+      "cta": "Comenta CARDAPIO"
+    },
+    "v3": {
+      "caption": "Enquanto eu dormia, 4 restaurantes receberam pedidos direto pelo link do Karda sem pagar taxa de plataforma. Zero % pro iFood.",
+      "hashtags": "#startupbrasil #saas #karda #guebly #restaurante #cardapiodigital",
+      "cta": "Comenta CARDAPIO"
+    },
+    "v4": {
+      "caption": "POV: mais um dia vendendo cardápio digital pra restaurante de SP. Dono perguntou se tem foto dos pratos. SIM. Ticket médio sobe 25%. FECHOU.",
+      "hashtags": "#startupbrasil #saas #karda #guebly #restaurante #cardapiodigital #delivery",
+      "cta": "Comenta CARDAPIO que eu mando o link"
+    }
+  }
+}

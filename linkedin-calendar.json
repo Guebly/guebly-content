@@ -82,5 +82,110 @@
     "product": "karda",
     "image": "out/karda-feed.png",
     "text": "Janeiro é o mês que restaurante fecha mais.\n\nSazonalidade real: menos fluxo, mesma estrutura de custo. E o marketplace ainda cobra comissão cheia.\n\nUm QR code nas mesas muda a matemática — o pedido que vem pelo Karda não tem taxa de marketplace.\n\nUm restaurante com 30 mesas, 2 viradas por dia, ticket médio R$ 60 — se 30% do movimento migrar pro canal próprio, são R$ 10.800 que ficam no caixa em vez de ir pra plataforma.\n\nkarda.guebly.com.br"
+  },
+  {
+    "date": "2027-01-08",
+    "time": "09:00",
+    "product": "sign",
+    "image": "out/sign-feed.png",
+    "text": "Descobri que escritórios de advocacia perdem em média 12 dias por contrato esperando assinatura.\n\n12 dias de follow-up, ligação, impressão, Correios.\n\nO Sign elimina isso. O cliente assina em 2 minutos pelo celular com certificado ICP-Brasil.\n\nsign.guebly.com.br"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "10:00",
+    "product": "converteza",
+    "image": "out/converteza-feed.png",
+    "text": "O maior problema de CRM não é preço nem feature.\n\nÉ adoção. O time não usa.\n\nO Converteza foi feito pra quem vende, não pra quem gosta de software. Em 10 minutos o time já está usando.\n\nconverteza.guebly.com.br"
+  },
+  {
+    "date": "2027-01-10",
+    "time": "09:00",
+    "product": "passolab",
+    "image": "out/passolab-feed.png",
+    "text": "Clínicas ABA usam ABLLS-R e VB-MAPP. Nenhum sistema genérico entende isso.\n\nO Passolab foi construído com esses protocolos integrados. Coleta de dados por tentativa, curvas de aprendizagem, objetivos por domínio.\n\napp.passolab.guebly.com.br/registro"
+  },
+  {
+    "date": "2027-01-11",
+    "time": "09:00",
+    "product": "karda",
+    "image": "out/karda-feed.png",
+    "text": "Restaurante com cardápio digital: ticket médio 25% maior em média.\n\nMotivo: o cliente vê a foto. Ele pede o que parece bom, não o que é mais barato.\n\nO Karda coloca foto em cada prato. Sem app, sem taxa.\n\nkarda.guebly.com.br"
+  },
+  {
+    "date": "2027-01-12",
+    "time": "10:00",
+    "product": "sign",
+    "image": "out/sign-feed.png",
+    "text": "DocuSign, ClickSign, D4Sign.\n\nTodos usam assinatura eletrônica simples. Para contratos acima de certo valor, procurações e imóveis, o ICP-Brasil é exigido por lei.\n\nO Sign usa ICP-Brasil nativo. Não é diferencial, é proteção.\n\nsign.guebly.com.br"
+  },
+  {
+    "date": "2027-01-13",
+    "time": "09:00",
+    "product": "converteza",
+    "image": "out/converteza-feed.png",
+    "text": "O lead ideal não existe. O lead que sumiu depois de uma boa conversa existe.\n\nO Converteza avisa quando retomar contato. Você não precisa lembrar — o sistema lembra por você.\n\nconverteza.guebly.com.br"
+  },
+  {
+    "date": "2027-01-14",
+    "time": "09:00",
+    "product": "passolab",
+    "image": "out/passolab-feed.png",
+    "text": "Relatório de evolução para a família do paciente: feito na mão, 2 horas, toda semana.\n\nNo Passolab, gerado automaticamente a partir dos registros de sessão. A família recebe o documento, você recupera as 2 horas.\n\napp.passolab.guebly.com.br/registro"
+  },
+  {
+    "date": "2027-01-15",
+    "time": "10:00",
+    "product": "sign",
+    "image": "out/sign-feed.png",
+    "text": "Calculei o custo de um contrato pelo processo tradicional:\n\nImpressão: R$2\nReconhecimento de firma: R$15\nCorreios: R$25\nTempo de espera: 7 dias\nRisco de o cliente sumir: alto\n\nO Sign: R$0 de custo variável, 2 minutos, certificado digital.\n\nsign.guebly.com.br"
+  },
+  {
+    "date": "2027-01-16",
+    "time": "09:00",
+    "product": "karda",
+    "image": "out/karda-feed.png",
+    "text": "O iFood cobra 12% a 27% por pedido.\n\nNum restaurante que fatura R$15.000/mês em delivery, isso é até R$4.050 de taxa — todo mês.\n\nO link do Karda é seu. Cliente acessa direto, sem intermediário, sem taxa.\n\nkarda.guebly.com.br"
+  },
+  {
+    "date": "2027-01-17",
+    "time": "10:00",
+    "product": "converteza",
+    "image": "out/converteza-feed.png",
+    "text": "Estudei times comerciais de 10-50 pessoas.\n\nO padrão: todo mundo sabe que precisa de CRM. Ninguém usa.\n\nMotivo real: configurar é trabalho, treinar é trabalho, manter atualizado é trabalho.\n\nO Converteza resolve os três. Em 10 minutos operacional.\n\nconverteza.guebly.com.br"
+  },
+  {
+    "date": "2027-01-19",
+    "time": "09:00",
+    "product": "passolab",
+    "image": "out/passolab-feed.png",
+    "text": "O Passolab não é adaptação de sistema genérico de saúde.\n\nFoi construído especificamente para o fluxo de clínicas ABA: coleta por tentativa, múltiplos terapeutas no mesmo paciente, protocolos comportamentais.\n\napp.passolab.guebly.com.br/registro"
+  },
+  {
+    "date": "2027-01-20",
+    "time": "09:00",
+    "product": "sign",
+    "image": "out/sign-feed.png",
+    "text": "5 documentos por mês de graça no Sign. Sem cartão.\n\nVocê cria sua conta, envia um documento de teste, o destinatário assina pelo celular em 2 minutos, você vê o certificado ICP-Brasil gerado em tempo real.\n\nSign agora: sign.guebly.com.br"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "10:00",
+    "product": "karda",
+    "image": "out/karda-feed.png",
+    "text": "Fui num restaurante essa semana e perguntei ao dono: quantos pedidos vêm do iFood vs direto?\n\nResposta: 70% iFood, 30% direto.\n\nEle paga taxa nos 70%. O Karda inverte esse jogo — cliente pede direto pelo link, sem taxa.\n\nkarda.guebly.com.br"
+  },
+  {
+    "date": "2027-01-23",
+    "time": "09:00",
+    "product": "converteza",
+    "image": "out/converteza-feed.png",
+    "text": "Timing é tudo em vendas.\n\nO cliente que sumiu há 3 semanas não está necessariamente fora — ele pode só estar aguardando o momento.\n\nO Converteza avisa na hora certa pra você aparecer na hora certa.\n\nconverteza.guebly.com.br"
+  },
+  {
+    "date": "2027-01-25",
+    "time": "09:00",
+    "product": "passolab",
+    "image": "out/passolab-feed.png",
+    "text": "Planos Passolab a partir de R$97/mês.\n\nMenos que um dia de trabalho de um terapeuta. Sem contrato, cancela quando quiser.\n\nTeste grátis, sem cartão: app.passolab.guebly.com.br/registro"
   }
 ]
